@@ -34,10 +34,33 @@ Hover to the course plan you would like to modify. The gear icon will be shown.
 You can modify whatever you like. Click the update button after you have finished modifying
 
 # Marking your favorite course plans
-(TODO)
+
+## 1. Go to the correct page
+Go back to the main page `/dashboard` (the page after you have logged in successfully).
+
+## 2. Hover to the course plan you want to mark as favorite
+![image](https://github.com/user-attachments/assets/b7593021-c667-4f8a-bc93-8fd164ef9b76)
+
+A start will be shown under the plan when being hovered.
+
+## 3. Click the star
+![image](https://github.com/user-attachments/assets/a9f37ff1-b992-4996-9f4a-8163ba244c5a)
+
+The star will be filled when being clicked. To unmark it as favorite, just click it once again.
+
+## 4. Check your own favorite course plans
+![image](https://github.com/user-attachments/assets/4dbe9e9f-c851-4899-b869-3d74de474f28)
+
+Click the `Starred` button next to the `Course plans` text. Only course plans which are marked as favorite will be shown.
+
+![image](https://github.com/user-attachments/assets/fd567c30-3c41-400c-b858-34b0020b670f)
+
 
 # Sorting course plans
-(TODO)
+You can sort your course plans by alphabetical order or last edit time.
+![image](https://github.com/user-attachments/assets/7af9999e-20bf-4cfd-9f1c-e8cd85800718)
+![image](https://github.com/user-attachments/assets/7b0b06ec-d471-4b13-9dd5-3d6f9fd99679)
+
 
 # Delete course plan
 (TODO)
