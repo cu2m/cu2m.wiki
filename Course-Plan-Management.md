@@ -58,7 +58,9 @@ Click the `Starred` button next to the `Course plans` text. Only course plans wh
 
 ## Sorting course plans
 You can sort your course plans by alphabetical order or last edit time.
+
 ![image](https://github.com/user-attachments/assets/7af9999e-20bf-4cfd-9f1c-e8cd85800718)
+
 ![image](https://github.com/user-attachments/assets/7b0b06ec-d471-4b13-9dd5-3d6f9fd99679)
 
 
