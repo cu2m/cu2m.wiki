@@ -1,23 +1,23 @@
 After clicking a specific course plan in the `/dashboard` page, you can start planning the course that you would like to study in the course plan page.
 
-![image](https://github.com/user-attachments/assets/bfc7099e-e3d9-4429-bcf4-53de88d4c9f3)
+<img src="https://github.com/user-attachments/assets/bfc7099e-e3d9-4429-bcf4-53de88d4c9f3" height="500px">
 
 ## Create new year plan
 
 ### 1. Click the middle blue button for newcomers
-![image](https://github.com/user-attachments/assets/4e6d1030-803c-474c-b94b-ef4b61763b3f)
+<img src="https://github.com/user-attachments/assets/4e6d1030-803c-474c-b94b-ef4b61763b3f" height="150px">
 
 For newly created plans, click the middle button.
 
 ### 2. Click the blue add button for more years
-![image](https://github.com/user-attachments/assets/650195c5-016d-47d4-a5ca-ca1e520b182b)
+<img src="https://github.com/user-attachments/assets/650195c5-016d-47d4-a5ca-ca1e520b182b" width="400px">
 
 To add more years, you can click the blue add button in the most right hand side of your course plan.
 
 ## Create / delete semesters
 
 ### 1. Click the green add button to add more semesters
-![image](https://github.com/user-attachments/assets/18b3feab-f661-4343-b9b2-f603303b937a)
+<img src="https://github.com/user-attachments/assets/18b3feab-f661-4343-b9b2-f603303b937a" width="400px">
 
 You can add more semesters by hovering the sides of the semester. Note that you can have at most three semester a year.
 
@@ -75,6 +75,6 @@ There are more information related to the course, including:
 - Corequisites: courses which can be used as the condition to study the current selected course.
 - Antirequisites: courses you cannot study beforehand if you wish to take the selected course.
 - Not for major: students which study those majors cannot study the selected course.
-
+- Prerequistites/Corequisites/Antirequisites (Not parsed): same as above, but the system could not parse the requisites. As a result, you will not see related warnings for this course.
 
 
