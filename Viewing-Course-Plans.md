@@ -16,4 +16,7 @@ In vertex-edge mode, courses are connected with arrows if they are correlated. T
 You can click a specific course to view its dependencies.
 
 ![image](https://github.com/user-attachments/assets/0dc48c9a-6b01-4ef5-9b5b-6ed06ac7cc55)
+
 If there are any course conflicts, it will be shown in red animated arrows.
+
+For now, this mode can only view your course plans. Modify feature will be added $\text{soon}^{\text{tm}}$.
