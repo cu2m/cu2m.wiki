@@ -53,3 +53,25 @@ Drag your desire course to a semester and drop it. It will update the plan autom
 ![image](https://github.com/user-attachments/assets/58247468-9976-48a2-9911-5f1b8f1bb1c3)
 
 Drag your desire course to the rubbish bin. It will be removed from the plan.
+
+## Obtain more information about a course
+
+1. Hover to the course in the search bar
+![image](https://github.com/user-attachments/assets/3a912950-2a86-42bd-aef1-11588b82d20a)
+
+This reveals an info button. Click on it to obtain detail information.
+
+2. Analyze the course through more information
+![image](https://github.com/user-attachments/assets/61c74c44-ce4e-46dc-976f-0d32fe72ed0f)
+
+There are more information related to the course, including:
+- Units: also know as credits. According to [Registration and Examinations Section, Registry (RES)](https://www.res.cuhk.edu.hk/en-gb/undergraduate-students/information-for-current-year-2-or-above-students/course-selection-and-add-drop/general-regulations-concerning-registration-and-course-selection), "[a] student shall take at least 9 units and no more than 18 units of courses in any term within the normative study period, unless s/he is on first or extended academic probation as provided for in Regulation 5.2. A student shall take no more than 6 units of courses in each summer session, and no student shall be allowed to take more than 39 units in an academic year". In short, the number of units normally indicates the rough workload of the course. The higher the units, the tougher the workload. Normal courses occupies 3 units.
+- Graded: if it is graded, then a letter grade will be given, which affects your cGPA, else it will only count pass or fail (or distinction, if there is any).
+- Description: the official description of the course from the department.
+- Prerequisites: courses you have to study before taking the selected course.
+- Corequisites: courses which can be used as the condition to study the current selected course.
+- Antirequisites: courses you cannot study beforehand if you wish to take the selected course.
+- Not for major: students which study those majors cannot study the selected course.
+
+
+
