@@ -1,4 +1,5 @@
 After clicking a specific course plan in the `/dashboard` page, you can start planning the course that you would like to study in the course plan page.
+
 ![image](https://github.com/user-attachments/assets/bfc7099e-e3d9-4429-bcf4-53de88d4c9f3)
 
 ## Create new year plan
@@ -57,11 +58,13 @@ Drag your desire course to the rubbish bin. It will be removed from the plan.
 ## Obtain more information about a course
 
 1. Hover to the course in the search bar
+
 ![image](https://github.com/user-attachments/assets/3a912950-2a86-42bd-aef1-11588b82d20a)
 
 This reveals an info button. Click on it to obtain detail information.
 
 2. Analyze the course through more information
+
 ![image](https://github.com/user-attachments/assets/61c74c44-ce4e-46dc-976f-0d32fe72ed0f)
 
 There are more information related to the course, including:
