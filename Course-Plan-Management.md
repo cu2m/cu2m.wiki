@@ -23,7 +23,7 @@ Upon success, you will be redirected to that specific course plan page.
 ## 1. Go to the correct page
 Go back to the main page `/dashboard` (the page after you have logged in successfully).
 
-## 2. Click gear icon
+## 2. Click the gear icon
 ![image](https://github.com/user-attachments/assets/52a5be99-86b8-4b84-8159-2b78d733022a)
 
 Hover to the course plan you would like to modify. The gear icon will be shown. 
@@ -31,7 +31,7 @@ Hover to the course plan you would like to modify. The gear icon will be shown.
 ## 3. Modify your information
 ![image](https://github.com/user-attachments/assets/dc421e15-50bd-4f42-94fa-082110a6e444)
 
-You can modify whatever you like. Click the update button after you have finished modifying
+You can modify whatever you like. Click the update button after you have finished modifying.
 
 # Marking your favorite course plans
 
@@ -63,6 +63,17 @@ You can sort your course plans by alphabetical order or last edit time.
 
 
 # Delete course plan
-(TODO)
 
+## 1. Go to the correct page
+Go back to the main page `/dashboard` (the page after you have logged in successfully).
+
+## 2. Click the rubbish bin icon
+![image](https://github.com/user-attachments/assets/52a5be99-86b8-4b84-8159-2b78d733022a)
+
+Hover to the course plan you would like to modify. The delete icon will be shown. 
+
+## 3. Confirm your deletion
+![image](https://github.com/user-attachments/assets/d1b54af1-0a15-4b5c-9330-f1139c982622)
+
+Delete operation is not revertible. Be cautious.
 
