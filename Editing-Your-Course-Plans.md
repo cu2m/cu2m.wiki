@@ -1,7 +1,7 @@
 After clicking a specific course plan in the `/dashboard` page, you can start planning the course that you would like to study in the course plan page.
 ![image](https://github.com/user-attachments/assets/bfc7099e-e3d9-4429-bcf4-53de88d4c9f3)
 
-# Create New Year Plan
+# Create new year plan
 
 ## 1. Click the middle blue button for newcomers
 ![image](https://github.com/user-attachments/assets/4e6d1030-803c-474c-b94b-ef4b61763b3f)
@@ -42,3 +42,14 @@ It is located in the bottom-left corner. You can search by course code (partial 
 
 The search bar automatically loads the courses if the keywords matches the course database.
 
+## 3. Add courses to your plans
+![image](https://github.com/user-attachments/assets/02b7ab7f-e466-434e-a412-b8616e3f72e9)
+
+Drag your desire course to a semester and drop it. It will update the plan automatically. All your changes will be saved in the server.
+
+![image](https://github.com/user-attachments/assets/6f370ddd-d2b9-47ec-b323-65172cc92c82)
+
+## 4. Remove courses from your plans
+![image](https://github.com/user-attachments/assets/58247468-9976-48a2-9911-5f1b8f1bb1c3)
+
+Drag your desire course to the rubbish bin. It will be removed from the plan.
