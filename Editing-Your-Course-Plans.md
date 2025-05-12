@@ -1,23 +1,23 @@
 After clicking a specific course plan in the `/dashboard` page, you can start planning the course that you would like to study in the course plan page.
 
-<img src="https://github.com/user-attachments/assets/bfc7099e-e3d9-4429-bcf4-53de88d4c9f3" height="500px">
+![image](https://github.com/user-attachments/assets/bfc7099e-e3d9-4429-bcf4-53de88d4c9f3)
 
 ## Create new year plan
 
 ### 1. Click the middle blue button for newcomers
-<img src="https://github.com/user-attachments/assets/4e6d1030-803c-474c-b94b-ef4b61763b3f" height="150px">
+![image](https://github.com/user-attachments/assets/4e6d1030-803c-474c-b94b-ef4b61763b3f)
 
 For newly created plans, click the middle button.
 
 ### 2. Click the blue add button for more years
-<img src="https://github.com/user-attachments/assets/650195c5-016d-47d4-a5ca-ca1e520b182b" width="400px">
+![image](https://github.com/user-attachments/assets/650195c5-016d-47d4-a5ca-ca1e520b182b)
 
 To add more years, you can click the blue add button in the most right hand side of your course plan.
 
 ## Create / delete semesters
 
 ### 1. Click the green add button to add more semesters
-<img src="https://github.com/user-attachments/assets/18b3feab-f661-4343-b9b2-f603303b937a" width="400px">
+![image](https://github.com/user-attachments/assets/18b3feab-f661-4343-b9b2-f603303b937a)
 
 You can add more semesters by hovering the sides of the semester. Note that you can have at most three semester a year.
 
