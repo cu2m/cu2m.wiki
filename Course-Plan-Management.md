@@ -44,7 +44,7 @@ Access and manage your course plans from the **Dashboard** (`/dashboard`), the p
 2. **Hover Over the Course Plan**
    - Hover over the course plan to display the **Star Icon**.
 
-   ![Star Icon](https://github.com/user-attachments/assets/b7593021-c667-4f8a-bc93-8fd164ef9b76)
+   ![Star Icon](https://github.com/user-attachments/assets/fe3b635a-18b1-4961-b697-f243b3dd36f8)
 
 3. **Toggle Favorite Status**
    - Click the star to mark the plan as a favorite (the star will fill).
