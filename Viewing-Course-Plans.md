@@ -19,7 +19,7 @@ You can view your course plans in two modes: **Grid Mode** or **Vertex-Edge Mode
   - Highlights course conflicts with red animated arrows.
   - Hover over a course with conflicts to see detailed reasons.
 
-For now, this mode can only view your course plans. Modify feature will be added $\text{soon}^{\text{tm}}$.
+For now, this mode can only view your course plans. Modify feature will be added $$\text{soon}^{\text{tm}}$$.
 
 - **Switch to Grid Mode**:
   - Click the **Grid View Icon** in the top-right corner.
