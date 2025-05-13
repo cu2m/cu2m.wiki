@@ -1,5 +1,3 @@
-# Plan Your Course Schedule
-
 After selecting a course plan from the **Dashboard** (`/dashboard`), you can organize your study schedule on the **Course Plan Page**.
 
 ![Course Plan Page](https://github.com/user-attachments/assets/bfc7099e-e3d9-4429-bcf4-53de88d4c9f3)
