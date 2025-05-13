@@ -23,3 +23,10 @@ Go to your mailbox and wait for the reset email. Make sure to check your spam / 
 
 ### 3. Reset your password
 After entering the link, you will be asked to enter your new password. Please select a safe password that you remember, and hopefully it will not be forgotten next time.
+
+## Logout
+### 1. Click the Logout button
+When you are logged in, you should see a logout button on right side of the navbar. Click on it.
+
+### 2. Be redirected to Logout page
+You should automatically be redirected to the login page after logout.
