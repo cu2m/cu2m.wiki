@@ -36,6 +36,9 @@ To use the course planning system, you must first create an account and log in.
    - Check your email inbox (including spam/junk folders) for a password reset email.
    - Click the provided reset link.
 
+![image](https://github.com/user-attachments/assets/482dd5ac-dbdc-4cf8-aa06-2bfe3f6b95be)
+
+
 3. **Set a New Password**
    - Follow the link to enter a new, secure password.
    - Choose a memorable password to avoid future resets.
