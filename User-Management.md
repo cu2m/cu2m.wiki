@@ -42,7 +42,8 @@ To use the course planning system, you must first create an account and log in.
 3. **Set a New Password**
    - Follow the link to enter a new, secure password.
    - Choose a memorable password to avoid future resets.
-TODO: Add reset password page screenshot
+
+![image](https://github.com/user-attachments/assets/89dff2a6-67a9-42c3-a41d-216109d74447)
 
 ## Log Out
 
