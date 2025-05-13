@@ -25,13 +25,16 @@ Access and manage your course plans from the **Dashboard** (`/dashboard`), the p
 2. **Select the Course Plan**
    - Hover over the course plan you want to edit to reveal the **Gear Icon**.
    - Click the gear icon.
+   
+   ![Gear Icon](https://github.com/user-attachments/assets/b0769dbb-aacc-44f9-acec-8ff4d171afe3)
 
-   ![Gear Icon](https://github.com/user-attachments/assets/52a5be99-86b8-4b84-8159-2b78d733022a)
+   
 
 3. **Update Information**
    - Modify the desired fields and click **Update** to save changes.
 
-   ![Edit Form](https://github.com/user-attachments/assets/dc421e15-50bd-4f42-94fa-082110a6e444)
+   ![Edit form](https://github.com/user-attachments/assets/ecbe3e9d-0cba-484a-9e05-f2be84e9ff0f)
+
 
 ## Mark a Course Plan as Favorite
 
