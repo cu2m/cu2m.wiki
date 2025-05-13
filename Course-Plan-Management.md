@@ -74,9 +74,10 @@ Access and manage your course plans from the **Dashboard** (`/dashboard`), the p
    - Hover over the course plan to reveal the **Trash Bin Icon**.
    - Click the trash bin icon.
 
-   ![Trash Bin Icon](https://github.com/user-attachments/assets/66989b19-44ed-47a4-bcb4-4a2f16ca7717)
+   ![Trash Bin Icon](https://github.com/user-attachments/assets/d06d70f0-4e3f-4d46-b049-9e4d14262b72)
+
 
 3. **Confirm Deletion**
    - Confirm the deletion. Note: This action is **irreversible**.
 
-   ![Deletion Confirmation](https://github.com/user-attachments/assets/cc6318f4-e820-47bf-9e45-409cf4ae225b)
+   ![Deletion Confirmation](https://github.com/user-attachments/assets/f2de46ce-5adc-4615-a865-c0fb6670eb90)
