@@ -24,6 +24,7 @@ Access and manage your course plans from the **Dashboard** (`/dashboard`), the p
 2. **Select the Course Plan**
    - Hover over the course plan you want to edit to reveal the **Gear Icon**.
    - Click the gear icon.
+
    ![Gear Icon](https://github.com/user-attachments/assets/52a5be99-86b8-4b84-8159-2b78d733022a)
 
 3. **Update Information**
@@ -37,11 +38,13 @@ Access and manage your course plans from the **Dashboard** (`/dashboard`), the p
 
 2. **Hover Over the Course Plan**
    - Hover over the course plan to display the **Star Icon**.
+
    ![Star Icon](https://github.com/user-attachments/assets/b7593021-c667-4f8a-bc93-8fd164ef9b76)
 
 3. **Toggle Favorite Status**
    - Click the star to mark the plan as a favorite (the star will fill).
    - Click again to unmark it.
+
    ![Filled Star](https://github.com/user-attachments/assets/a9f37ff1-b992-4996-9f4a-8163ba244c5a)
 
 4. **View Favorite Course Plans**
@@ -64,6 +67,7 @@ Access and manage your course plans from the **Dashboard** (`/dashboard`), the p
 2. **Select the Course Plan**
    - Hover over the course plan to reveal the **Trash Bin Icon**.
    - Click the trash bin icon.
+
    ![Trash Bin Icon](https://github.com/user-attachments/assets/52a5be99-86b8-4b84-8159-2b78d733022a)
 
 3. **Confirm Deletion**
