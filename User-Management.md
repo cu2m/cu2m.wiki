@@ -11,12 +11,16 @@ To use the course planning system, you must first create an account and log in.
    - Fill in your details, using the same email address provided for the license key.
    - Submit the form to create your account.
 
+![Screenshot 2025-05-13 221308](https://github.com/user-attachments/assets/4fcb76fe-ff03-4e3d-b718-3d15fd7f6b1d)
+
 ## Log In
 
 1. **Enter Credentials**
    - Go to the website. If not logged in, you’ll be redirected to the login page.
    - Enter your username and password, then click **Login**.
    - On success, you’ll be taken to the **Dashboard** to manage course plans.
+
+![Screenshot 2025-05-13 221358](https://github.com/user-attachments/assets/98a827c6-9611-4570-8567-79cbd70a24dd)
 
 
 ## Reset a Forgotten Password
@@ -25,6 +29,9 @@ To use the course planning system, you must first create an account and log in.
    - On the website, click **Forgot Password?**.
    - Enter the email address used during registration.
 
+![Screenshot 2025-05-13 221415](https://github.com/user-attachments/assets/d90fdf59-f78f-4a5a-af00-125c4de1a6bc)
+
+
 2. **Access the Reset Link**
    - Check your email inbox (including spam/junk folders) for a password reset email.
    - Click the provided reset link.
@@ -32,13 +39,15 @@ To use the course planning system, you must first create an account and log in.
 3. **Set a New Password**
    - Follow the link to enter a new, secure password.
    - Choose a memorable password to avoid future resets.
-   ![Reset Password Form Placeholder](insert-image-link-here)
+TODO: Add reset password page screenshot
 
 ## Log Out
 
 1. **Initiate Logout**
    - While logged in, locate the **Logout** button on the right side of the navigation bar.
    - Click the button.
+
+![image](https://github.com/user-attachments/assets/54e4259b-8df3-4928-9528-b79569a25151)
 
 
 2. **Confirm Logout**
