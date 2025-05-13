@@ -1,5 +1,3 @@
-# Manage Course Plans
-
 Access and manage your course plans from the **Dashboard** (`/dashboard`), the page displayed after logging in.
 
 ## Create a Course Plan
