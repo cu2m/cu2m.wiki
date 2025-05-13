@@ -4,14 +4,17 @@ Access and manage your course plans from the **Dashboard** (`/dashboard`), the p
 
 1. **Click the Add Button (+)**
    - Locate the card with the "+" icon on the left side of the Dashboard.
+
    ![Add Button](https://github.com/user-attachments/assets/498ad67d-07a0-4727-be93-253844f2934c)
 
 2. **Enter Course Plan Details**
    - Fill in the required information to identify your course plan later.
+
    ![Course Plan Form](https://github.com/user-attachments/assets/80b1245c-90d2-4d0c-8042-01e8fe407434)
 
 3. **Submit and Wait**
    - After submission, you’ll be redirected to the new course plan’s page upon success.
+
    ![Success Redirect](https://github.com/user-attachments/assets/014792e0-86de-42fe-9ffb-28098edbcfeb)
 
 ## Edit a Course Plan
@@ -27,6 +30,7 @@ Access and manage your course plans from the **Dashboard** (`/dashboard`), the p
 
 3. **Update Information**
    - Modify the desired fields and click **Update** to save changes.
+
    ![Edit Form](https://github.com/user-attachments/assets/dc421e15-50bd-4f42-94fa-082110a6e444)
 
 ## Mark a Course Plan as Favorite
@@ -47,6 +51,7 @@ Access and manage your course plans from the **Dashboard** (`/dashboard`), the p
 
 4. **View Favorite Course Plans**
    - Click the **Starred** button next to the “Course Plans” text to display only favorited plans.
+
    ![Starred Button](https://github.com/user-attachments/assets/4dbe9e9f-c851-4899-b869-3d74de474f28)
    ![Starred View](https://github.com/user-attachments/assets/fd567c30-3c41-400c-b858-34b0020b670f)
 
@@ -70,4 +75,5 @@ Access and manage your course plans from the **Dashboard** (`/dashboard`), the p
 
 3. **Confirm Deletion**
    - Confirm the deletion. Note: This action is **irreversible**.
+
    ![Deletion Confirmation](https://github.com/user-attachments/assets/d1b54af1-0a15-4b5c-9330-f1139c982622)
