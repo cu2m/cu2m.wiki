@@ -25,16 +25,13 @@ Access and manage your course plans from the **Dashboard** (`/dashboard`), the p
 2. **Select the Course Plan**
    - Hover over the course plan you want to edit to reveal the **Gear Icon**.
    - Click the gear icon.
-   
-   ![Gear Icon](https://github.com/user-attachments/assets/b0769dbb-aacc-44f9-acec-8ff4d171afe3)
 
-   
+   ![Gear Icon](https://github.com/user-attachments/assets/b0769dbb-aacc-44f9-acec-8ff4d171afe3)
 
 3. **Update Information**
    - Modify the desired fields and click **Update** to save changes.
 
    ![Edit form](https://github.com/user-attachments/assets/ecbe3e9d-0cba-484a-9e05-f2be84e9ff0f)
-
 
 ## Mark a Course Plan as Favorite
 
@@ -55,15 +52,18 @@ Access and manage your course plans from the **Dashboard** (`/dashboard`), the p
 4. **View Favorite Course Plans**
    - Click the **Starred** button next to the “Course Plans” text to display only favorited plans.
 
-   ![Starred Button](https://github.com/user-attachments/assets/4dbe9e9f-c851-4899-b869-3d74de474f28)
-   ![Starred View](https://github.com/user-attachments/assets/fd567c30-3c41-400c-b858-34b0020b670f)
+![Starred Button](https://github.com/user-attachments/assets/4dbe9e9f-c851-4899-b869-3d74de474f28)
+
+![Starred View](https://github.com/user-attachments/assets/fd567c30-3c41-400c-b858-34b0020b670f)
 
 ## Sort Course Plans
 
 - Sort your course plans by **Alphabetical Order** or **Last Edited Time**.
 - Use the sorting options on the Dashboard.
-![Sort Option 1](https://github.com/user-attachments/assets/7af9999e-20bf-4cfd-9f1c-e8cd85800718)
-![Sort Option 2](https://github.com/user-attachments/assets/7b0b06ec-d471-4b13-9dd5-3d6f9fd99679)
+
+![Alphabetical Order](https://github.com/user-attachments/assets/7af9999e-20bf-4cfd-9f1c-e8cd85800718)
+
+![Last Edited Time](https://github.com/user-attachments/assets/7b0b06ec-d471-4b13-9dd5-3d6f9fd99679)
 
 ## Delete a Course Plan
 

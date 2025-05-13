@@ -6,7 +6,7 @@ After selecting a course plan from the **Dashboard** (`/dashboard`), you can org
 
 1. **Create a New Year Plan (First-Time Setup)**
    - For a newly created course plan, click the **Middle Blue Button** on the Course Plan Page.
-   
+
    ![Middle Blue Button](https://github.com/user-attachments/assets/4e6d1030-803c-474c-b94b-ef4b61763b3f)
 
 2. **Add Additional Years**
