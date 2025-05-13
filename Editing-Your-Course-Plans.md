@@ -12,7 +12,7 @@ After selecting a course plan from the **Dashboard** (`/dashboard`), you can org
 2. **Add Additional Years**
    - To include more years, click the **Blue Add Button** on the far-right side of the Course Plan Page.
 
-   ![Blue Add Button](https://github.com/user-attachments/assets/650195c5-016d-47d4-a5ca-ca1e520b182b)
+   ![Blue Add Button](https://github.com/user-attachments/assets/c9c44469-b785-47aa-a7aa-2233ee46ba88)
 
 ## Manage Semesters
 
@@ -39,7 +39,7 @@ After selecting a course plan from the **Dashboard** (`/dashboard`), you can org
    - Click the **Search Bar** in the bottom-left corner.
    - Enter a full or partial course code or keywords (from the course title or description).
 
-   ![Search Bar](https://github.com/user-attachments/assets/9b0aaa15-8844-4157-961a-c65fff438483)
+   ![Search Bar](https://github.com/user-attachments/assets/ddc73914-ea1c-4cc5-8b5b-c52a0063a375)
 
 2. **View Search Results**
    - The search bar automatically displays matching courses from the database.
@@ -50,14 +50,14 @@ After selecting a course plan from the **Dashboard** (`/dashboard`), you can org
    - Drag a course from the search results to a semester and drop it.
    - The plan updates automatically, and changes are saved to the server.
 
-   ![Drag and Drop](https://github.com/user-attachments/assets/02b7ab7f-e466-434e-a412-b8616e3f72e9)
+   ![Drag and Drop](https://github.com/user-attachments/assets/34c0b1de-084a-48b5-81c4-c4cf002a62fe)
 
-   ![Updated Plan](https://github.com/user-attachments/assets/6f370ddd-d2b9-47ec-b323-65172cc92c82)
+   ![Updated Plan](https://github.com/user-attachments/assets/5ec4dd74-761d-4004-94d4-3e3526946e74)
 
 4. **Remove a Course**
    - Drag a course from a semester to the **Trash Bin** to remove it.
 
-   ![Remove Course](https://github.com/user-attachments/assets/58247468-9976-48a2-9911-5f1b8f1bb1c3)
+   ![Remove Course](https://github.com/user-attachments/assets/7d06b29a-9cb7-43dc-b28d-7427c343db26)
 
 ## View Course Details
 
@@ -78,4 +78,4 @@ After selecting a course plan from the **Dashboard** (`/dashboard`), you can org
      - **Not for Major**: Majors ineligible to take the course.
      - **Unparsed Requisites**: Prerequisites, corequisites, or antirequisites not processed by the system (no related warnings provided).
 
-   ![Course Details](https://github.com/user-attachments/assets/61c74c44-ce4e-46dc-976f-0d32fe72ed0f)
+   ![Course Details](https://github.com/user-attachments/assets/85ce593a-c980-422f-babc-6565d59f804a)
