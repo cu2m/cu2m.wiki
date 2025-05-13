@@ -11,7 +11,7 @@ To use the course planning system, you must first create an account and log in.
    - Fill in your details, using the same email address provided for the license key.
    - Submit the form to create your account.
 
-![Sign up form](https://github.com/user-attachments/assets/4fcb76fe-ff03-4e3d-b718-3d15fd7f6b1d)
+![Registration form](https://github.com/user-attachments/assets/4fcb76fe-ff03-4e3d-b718-3d15fd7f6b1d)
 
 ## Log In
 
@@ -34,7 +34,7 @@ To use the course planning system, you must first create an account and log in.
    - Check your email inbox (including spam/junk folders) for a password reset email.
    - Click the provided reset link.
 
-![Reset email](https://github.com/user-attachments/assets/482dd5ac-dbdc-4cf8-aa06-2bfe3f6b95be)
+![Mailbox](https://github.com/user-attachments/assets/482dd5ac-dbdc-4cf8-aa06-2bfe3f6b95be)
 
 3. **Set a New Password**
    - Follow the link to enter a new, secure password.
@@ -48,7 +48,7 @@ To use the course planning system, you must first create an account and log in.
    - While logged in, locate the **Logout** button on the right side of the navigation bar.
    - Click the button.
 
-![Logout button](https://github.com/user-attachments/assets/54e4259b-8df3-4928-9528-b79569a25151)
+![Topbar logout button](https://github.com/user-attachments/assets/54e4259b-8df3-4928-9528-b79569a25151)
 
 2. **Confirm Logout**
    - You’ll be automatically redirected to the login page.

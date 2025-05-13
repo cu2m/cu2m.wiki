@@ -52,9 +52,9 @@ Access and manage your course plans from the **Dashboard** (`/dashboard`), the p
 4. **View Favorite Course Plans**
    - Click the **Starred** button next to the “Course Plans” text to display only favorited plans.
 
-![Starred Button](https://github.com/user-attachments/assets/4dbe9e9f-c851-4899-b869-3d74de474f28)
+![Starred Button](https://github.com/user-attachments/assets/bca18046-71e2-4218-843a-dd9a86eda4aa)
 
-![Starred View](https://github.com/user-attachments/assets/fd567c30-3c41-400c-b858-34b0020b670f)
+![Starred View](https://github.com/user-attachments/assets/ef752dd8-40f2-4836-9b21-ccbcef97ced3)
 
 ## Sort Course Plans
 
@@ -74,9 +74,9 @@ Access and manage your course plans from the **Dashboard** (`/dashboard`), the p
    - Hover over the course plan to reveal the **Trash Bin Icon**.
    - Click the trash bin icon.
 
-   ![Trash Bin Icon](https://github.com/user-attachments/assets/52a5be99-86b8-4b84-8159-2b78d733022a)
+   ![Trash Bin Icon](https://github.com/user-attachments/assets/d06d70f0-4e3f-4d46-b049-9e4d14262b72)
 
 3. **Confirm Deletion**
    - Confirm the deletion. Note: This action is **irreversible**.
 
-   ![Deletion Confirmation](https://github.com/user-attachments/assets/d1b54af1-0a15-4b5c-9330-f1139c982622)
+   ![Deletion Confirmation](https://github.com/user-attachments/assets/f2de46ce-5adc-4615-a865-c0fb6670eb90)
