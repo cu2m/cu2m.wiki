@@ -20,3 +20,9 @@ You can click a specific course to view its dependencies.
 If there are any course conflicts, it will be shown in red animated arrows.
 
 For now, this mode can only view your course plans. Modify feature will be added $\text{soon}^{\text{tm}}$.
+
+You can hover over any course with conflict(s) to know more about the exact reason.
+
+![image](https://github.com/user-attachments/assets/052081ce-89b7-4de9-abca-6df57ca967ac)
+![image](https://github.com/user-attachments/assets/d469bd84-dfef-4a81-912c-e5982b4c8911)
+
