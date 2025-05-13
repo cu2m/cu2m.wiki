@@ -56,13 +56,16 @@ Access and manage your course plans from the **Dashboard** (`/dashboard`), the p
    - Click the **Starred** button next to the “Course Plans” text to display only favorited plans.
 
    ![Starred Button](https://github.com/user-attachments/assets/bca18046-71e2-4218-843a-dd9a86eda4aa)
+
    ![Starred View](https://github.com/user-attachments/assets/ef752dd8-40f2-4836-9b21-ccbcef97ced3)
 
 ## Sort Course Plans
 
    - Sort your course plans by **Alphabetical Order** or **Last Edited Time**.
    - Use the sorting options on the Dashboard.
+
    ![Sort Option 1](https://github.com/user-attachments/assets/7af9999e-20bf-4cfd-9f1c-e8cd85800718)
+
    ![Sort Option 2](https://github.com/user-attachments/assets/7b0b06ec-d471-4b13-9dd5-3d6f9fd99679)
 
 ## Delete a Course Plan
